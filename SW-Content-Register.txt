@@ -1,0 +1,21 @@
+Release name: dm-rt1180-hsb
+Release version: 1.0
+Outgoing Licenses: BSD-3-Clause
+License File:      License.txt
+Description:       i.MX RT1180 Holoscan Sensor Bridge demo
+                   FRDM: Integrated PMSM motor control. CM33 runs PMSM FOC motor control with FreeMASTER, 
+                   CM7 streams motor position data to NVIDIA GPU via RoCEv2/Hololink protocol over Ethernet
+                   EVK: CM33 triggers CM7 image. CM7 streams counter data to NVIDIA GPU via RoCEv2/Hololink protocol over Ethernet
+Release location:  https://github.com/nxp-appcodehub/dm-rt1180-hsb
+Origin:	
+                   NXP (BSD-3-Clause)
+                   NVIDIA HSB/Hololink (Apache-2.0)
+                   CMSIS v6.1.0 (Apache-2.0) - https://github.com/ARM-software/CMSIS_6/releases/tag/6.1.0
+                   FreeRTOS kernel v11.0.1 (MIT) - https://github.com/FreeRTOS/FreeRTOS-Kernel
+                   lwIP v2024-02-19 (BSD-3-Clause) - http://savannah.nongnu.org/projects/lwip
+ 
+Package Name:      multicore_trigger_cm33.elf
+Outgoing License:  BSD-3-Clause
+Origin:            NXP (BSD-3-Clause)
+                   CMSIS v6.1.0 (Apache-2.0) - https://github.com/ARM-software/CMSIS_6/releases/tag/6.1.0
+                   MCMGR v5.0.1 (BSD-3-Clause) - https://github.com/nxp-mcuxpresso/mcux-mcmgr

@@ -1,0 +1,15 @@
+rsource "${SdkRootDirPath}/Kconfig.mcuxpresso"
+config CUSTOM_APP_LWIP_PING_FREERTOS
+    bool
+    default y
+    select MCUX_PRJSEG_config.arm.warn_as_error
+    select MCUX_PRJSEG_config.arm.shared
+    select MCUX_PRJSEG_config.kinetis.shared
+    select MCUX_PRJSEG_config.device_core.define
+    select MCUX_PRJSEG_config.arm.core.cm7f
+    select MCUX_PRJSEG_config.arm.core.fpu.fpv5_dp
+    select MCUX_COMPONENT_CMSIS_Include_core_cm
+    select MCUX_PRJSEG_module.device.suite
+    select MCUX_COMPONENT_driver.netc_rt1180
+    select MCUX_COMPONENT_component.silicon_id_imxrt1180
+    select MCUX_COMPONENT_component.eth_phy_common

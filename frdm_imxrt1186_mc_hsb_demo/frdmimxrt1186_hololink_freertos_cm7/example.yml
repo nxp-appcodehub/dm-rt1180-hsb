@@ -1,0 +1,44 @@
+lwip_ping_freertos:
+  boards:
+    frdmimxrt1186@cm33:
+    - -armgcc@debug
+    - -armgcc@hyperram_debug
+    - -armgcc@hyperram_release
+    - -armgcc@release
+    - -iar@debug
+    - -iar@hyperram_debug
+    - -iar@hyperram_release
+    - -iar@release
+    - -mdk@debug
+    - -mdk@hyperram_debug
+    - -mdk@hyperram_release
+    - -mdk@release
+    frdmimxrt1186@cm7:
+    - -armgcc@debug
+    - -armgcc@hyperram_debug
+    - -armgcc@hyperram_release
+    - -armgcc@release
+    - -iar@debug
+    - -iar@hyperram_debug
+    - -iar@hyperram_release
+    - -iar@release
+    - -mdk@debug
+    - -mdk@hyperram_debug
+    - -mdk@hyperram_release
+    - -mdk@release
+  contents:
+    document:
+      brief: The lwip_ping demo application demonstrates a Ping Demo on the lwIP TCP/IP
+        stack which using the ICMP protocol. Theapplication periodically sends the
+        ICMP echo request to a PC and processes the PC reply. Type the "ping $board_address"in
+        the PC command window to send an ICMP echo request to the board. The lwIP
+        stack sends the ICMP echo reply back to thePC.
+      category: lwip_examples
+      example_readme:
+      - examples/lwip_examples/lwip_ping/freertos/readme.md
+      - ${board_root}/${board}/lwip_examples/lwip_ping/freertos/example_board_readme.md
+      - ${board_root}/${board}/examples_shared_readme.md
+      name: lwip_ping_freertos${core_id_suffix_name}
+    meta_path: examples/lwip_examples/lwip_ping/freertos/.
+    project-root-path: boards/${board}/lwip_examples/lwip_ping/freertos/${multicore_foldername}
+  section-type: freestanding_application

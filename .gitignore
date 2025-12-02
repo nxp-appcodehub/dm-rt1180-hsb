@@ -1,0 +1,16 @@
+
+# =============== VSCode auto-generated and build directories ============
+
+frdm_imxrt1186_mc_hsb_demo/frdmimxrt1186_hololink_freertos_cm7/.secureprovisioning
+frdm_imxrt1186_mc_hsb_demo/frdmimxrt1186_hololink_freertos_cm7/__repo__
+frdm_imxrt1186_mc_hsb_demo/frdmimxrt1186_hololink_freertos_cm7/flexspi_nor_debug
+frdm_imxrt1186_mc_hsb_demo/frdmimxrt1186_mc_pmsm_enc_cm33/flexspi_nor_debug
+frdm_imxrt1186_mc_hsb_demo/frdmimxrt1186_mc_pmsm_enc_cm33/debug
+frdm_imxrt1186_mc_hsb_demo/frdmimxrt1186_mc_pmsm_enc_cm33/__repo__
+frdm_imxrt1186_mc_hsb_demo/frdmimxrt1186_mc_pmsm_enc_cm33/.secureprovisioning
+
+# ===========================================================
+
+evk_imxrt1189_counter_hsb_demo/cm7/iar/Debug/
+evk_imxrt1189_counter_hsb_demo/cm7/iar/flexspi_nor_debug/
+evk_imxrt1189_counter_hsb_demo/cm7/iar/settings/
