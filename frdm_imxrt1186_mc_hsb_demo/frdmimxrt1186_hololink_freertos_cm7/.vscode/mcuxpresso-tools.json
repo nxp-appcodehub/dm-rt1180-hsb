@@ -1,0 +1,16 @@
+{
+  "version": "25.3",
+  "toolchainPath": "C:/NXP/MCUXpressoIDE_25.6.136/ide/tools",
+  "linkedProjects": [],
+  "trustZoneType": "none",
+  "multicoreType": "none",
+  "projectType": "sdk-v2-freestanding",
+  "projectName": "frdmimxrt1186_hololink_freertos_cm7",
+  "sdk": {
+    "path": "c:\\_DDM\\mcux_sdk_v25_12_00",
+    "version": "25.12.0",
+    "boardId": "frdmimxrt1186",
+    "deviceId": "MIMXRT1186xxxxx",
+    "coreId": "cm7"
+  }
+}

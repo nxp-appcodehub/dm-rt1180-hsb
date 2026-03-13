@@ -1,0 +1,21 @@
+mc_pmsm_enc:
+  boards:
+    frdmimxrt1186@cm7:
+    - +armgcc@flexspi_nor_hyperram_debug
+    - +armgcc@flexspi_nor_hyperram_release
+    - +iar@flexspi_nor_hyperram_debug
+    - +iar@flexspi_nor_hyperram_release
+    - +mdk@flexspi_nor_hyperram_debug
+    - +mdk@flexspi_nor_hyperram_release
+  contents:
+    document:
+      brief: This example demonstrates the control of the PMSM.
+      category: demo_apps
+      example_readme:
+      - examples/demo_apps/mc_pmsm/pmsm_enc/readme.md
+      - ${board_root}/${board}/demo_apps/mc_pmsm/pmsm_enc/example_board_readme.md
+      - ${board_root}/${board}/examples_shared_readme.md
+      name: mc_pmsm_enc${core_id_suffix_name}
+    meta_path: examples/demo_apps/mc_pmsm/pmsm_enc
+    project-root-path: boards/${board}/demo_apps/mc_pmsm/pmsm_enc/${multicore_foldername}
+  section-type: freestanding_application
